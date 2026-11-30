@@ -14,7 +14,7 @@
 #   http://192.168.1.10:8080            (any plain web server)
 # You can also override it at runtime:  COMMUNITY_SCRIPTS_URL=... bash retroassembly.sh
 # ------------------------------------------------------------------------------
-export COMMUNITY_SCRIPTS_URL="${COMMUNITY_SCRIPTS_URL:-https://raw.githubusercontent.com/bluser86/proxmoxve-scripts/main}"
+export COMMUNITY_SCRIPTS_URL="${COMMUNITY_SCRIPTS_URL:-https://raw.githubusercontent.com/bluser86/proxmoxve-scripts/refs/heads/main}"
 
 # The shared engine (build.func etc.) stays upstream; only the app scripts are yours.
 _CS_CORE_URL="${COMMUNITY_SCRIPTS_CORE_URL:-https://raw.githubusercontent.com/community-scripts/core/main}"
